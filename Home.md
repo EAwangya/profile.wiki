@@ -1,32 +1,57 @@
+<details><summary>About company</summary>
+
+Genentech, Inc. is an American biotechnology corporation with headquartered in South San Francisco, California, founded in 1976. It's  regarded as the world's first biotechnology company. It's now a member of the Roche Group. Genentech is dedicated to pursuing science to discover and develop medicines for people with serious and life-threatening diseases. 
+
+</details>
+
 <details><summary>Interest</summary>
+
 I am genuinely excited about the prospect of working at Genentech as a Software Development Engineer. 
-The company's rich history in biotechnology, combined with its commitment to innovation and patient-centric solutions, deeply resonates with my values. 
-I am eager to contribute my skills to projects that have a meaningful impact on healthcare outcomes. 
-The collaborative and inclusive work culture at Genentech aligns with my belief in the power of interdisciplinary collaboration, and I am particularly drawn to the opportunities for continuous learning and career development that the company offers. 
-Overall, I see Genentech as not just a workplace but a place where I can make a real difference and continue to grow professionally.
+The company's rich history in biotechnology, combined with its commitment to innovation 
+and patient-centric solutions, deeply resonates with my values. 
+I am eager to contribute my skills to projects that have a meaningful impact on 
+healthcare outcomes. 
+The collaborative and inclusive work culture at Genentech aligns with my belief in the 
+power of interdisciplinary collaboration, and I am particularly drawn to the opportunities 
+for continuous learning and career development that the company offers. 
+Overall, I see Genentech as not just a workplace but a place where I can make a real 
+difference and continue to grow professionally.
 </details>
 
 <details><summary>Tell me about yourself and projects you have worked on</summary>
 
-Thank you for the opportunity to share about myself and my projects. I am a dedicated DevOps engineer with a passion for streamlining software development processes and optimizing infrastructure. Throughout my career, I have been involved in various projects where I've contributed to the successful deployment and maintenance of complex systems.
+Thank you for the opportunity to share about myself and my projects. I am a dedicated DevOps 
+engineer with a passion for streamlining software development processes and optimizing infrastructure. 
+Throughout my career, I have been involved in various projects where I've contributed to the 
+successful deployment and maintenance of complex systems.
 
-In my previous role at Company XYZ, I was responsible for implementing and managing CI/CD pipelines using tools such as Jenkins and GitLab. I collaborated closely with development teams to automate build, test, and deployment processes, resulting in faster release cycles and improved software quality.
+In my previous role at Company XYZ, I was responsible for implementing and managing CI/CD 
+pipelines using tools such as Jenkins and GitLab. I collaborated closely with development 
+teams to automate build, test, and deployment processes, resulting in faster release cycles 
+and improved software quality.
 
-One significant project I worked on was the migration of a monolithic application to a microservices architecture. I led the effort to containerize the application using Docker and orchestrated the deployment using Kubernetes. By breaking down the application into microservices, we achieved greater scalability, resilience, and deployment flexibility.
+One significant project I worked on was the migration of a monolithic application
+ to a microservices architecture. I led the effort to containerize the application using 
+Docker and orchestrated the deployment using Kubernetes. By breaking down the application 
+into microservices, we achieved greater scalability, resilience, and deployment flexibility.
 
-I also have experience with infrastructure provisioning and configuration management. At Company ABC, I implemented infrastructure-as-code practices using tools like Terraform and Ansible. I designed and maintained cloud environments on AWS, ensuring high availability and efficient resource utilization.
+I also have experience with infrastructure provisioning and configuration management. 
+At Company ABC, I implemented infrastructure-as-code practices using tools like 
+Terraform and Ansible. I designed and maintained cloud environments on AWS, 
+ensuring high availability and efficient resource utilization.
 
-Furthermore, I have a strong focus on monitoring and observability. I implemented centralized logging and metrics collection using ELK Stack and Prometheus, enabling proactive issue detection and troubleshooting.
+Furthermore, I have a strong focus on monitoring and observability. 
+I implemented centralized logging and metrics collection using ELK Stack and Prometheus, 
+enabling proactive issue detection and troubleshooting.
 
-Apart from technical expertise, I am an advocate for collaboration and continuous learning. I enjoy working in cross-functional teams, fostering effective communication and knowledge sharing.
+Apart from technical expertise, I am an advocate for collaboration and continuous learning. 
+I enjoy working in cross-functional teams, fostering effective communication and knowledge sharing.
 
-In summary, my experience encompasses CI/CD pipeline automation, microservices architecture, infrastructure-as-code, cloud platforms, and monitoring. I'm passionate about utilizing DevOps principles to improve software delivery, increase efficiency, and enhance overall system performance."
+In summary, my experience encompasses CI/CD pipeline automation, microservices architecture, 
+infrastructure-as-code, cloud platforms, and monitoring. I'm passionate about utilizing DevOps 
+principles to improve software delivery, increase efficiency, and enhance overall system performance."
 
-What are your salary expectations?
-Based on my research and understanding of the position's responsibilities and market standards, I am seeking a salary range of $130000 - $180000. However, I am open to discussing this further and considering the overall benefits package and opportunities for growth within the company. I believe in fair compensation that aligns with the value I can bring to the organization.
 
-Do you have prior programming experience beyond shell scripts, and if so in which language(s)?
-Yes, I have prior programming experience beyond shell scripts. I have experience in Python, PHP and Javascript
 </details>
 
 
@@ -148,5 +173,12 @@ and involving the team in decision-making.
 
 In this example, the emphasis is on the steps taken to resolve the conflict, fostering collaboration,
  and achieving a mutually beneficial outcome.
+
+</details>
+
+<details><summary>What are your salary expectations?</summary>
+
+
+Based on my research and understanding of the position's responsibilities and market standards, I am seeking a salary range of $130000 - $180000. However, I am open to discussing this further and considering the overall benefits package and opportunities for growth within the company. I believe in fair compensation that aligns with the value I can bring to the organization.
 
 </details>
