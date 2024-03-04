@@ -356,8 +356,8 @@ I stay actively engaged with the monitoring community, exploring new tools and b
 
 </details>
 
-<details><summary>About company</summary>
-
+<details><summary>Career goals</summary>
+In my next position, I aim to further develop my skills in data analysis and project management. I am looking for a role that aligns with my passion for technology and innovation. I aspire to take on a leadership role, contributing my expertise to impactful projects and aligning with a company that values collaboration and innovation. Ultimately, I see myself growing into a leadership position in the tech industry, driving positive change and innovation.
 </details>
 
 <details><summary>DevSecOps</summary>
